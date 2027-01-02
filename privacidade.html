@@ -16,12 +16,13 @@
 <header class="abertura"><div class="meio topo"><a href="index.html"><strong>Incomoda</strong></a></div></header>
 <main class="meio texto">
 <h1>Política de privacidade</h1>
-<p>Vale para o Incomoda no Android, no Windows e no Linux. Atualizada em 29 de dezembro de 2026.</p>
+<p>Vale para o Incomoda no Android, no Windows e no Linux, e para a página do modo família. Atualizada em 1 de janeiro de 2027.</p>
 <h2>Em resumo</h2>
-<p>O Incomoda não tem servidor próprio, conta, anúncios nem telemetria própria. Seus dados ficam no seu aparelho e só saem dele nos casos descritos aqui.</p>
+<p>O Incomoda não tem conta, anúncios nem telemetria própria. O único recurso com um servidor do Incomoda é o modo família, que só funciona se você entrar nele e guarda tudo cifrado. Seus dados ficam no seu aparelho e só saem dele nos casos descritos aqui.</p>
 <h2>O que fica no aparelho</h2>
 <ul>
 <li>Tarefas, notas, anexos, áudios, rotinas, eventos e sessões de foco.</li>
+<li>O humor que você marca em cada dia, com o histórico. Ele não vai para a sincronização; só entra no backup que você mesmo cria. No modo família, só o humor do dia é mostrado à família.</li>
 <li>No Android, com a sua permissão, o tempo de uso dos apps, para mostrar o seu progresso e bloquear distrações.</li>
 <li>No celular, as suas conversas com o Incomoda (perguntas e respostas), até você apagar. Elas ficam cifradas e não vão para o backup nem para a sincronização.</li>
 <li>A gravação e a transcrição de áudio. O som não é enviado para a internet.</li>
@@ -34,13 +35,23 @@
 <li><strong>Pesquisa na web:</strong> o texto da pergunta, para Bing e Wikipédia, depois que você confirma.</li>
 <li><strong>Modelos de IA e de transcrição:</strong> o app baixa os arquivos de Hugging Face, Ollama ou Google. Seus dados não vão junto.</li>
 <li><strong>Sincronização:</strong> só se você ligar. Tarefas, rotinas, eventos e notas vão para o destino que você escolher: uma pasta, WebDAV, Google Drive ou OneDrive. Anexos e áudios não vão.</li>
+<li><strong>Modo família:</strong> só se você criar uma família ou aceitar um convite. Veja a seção abaixo.</li>
 <li><strong>Agendas do Google e da Microsoft:</strong> só se você conectar. O app lê os eventos e envia os que você criar ou mudar.</li>
 <li><strong>Slack:</strong> só se você conectar. O app muda o seu status durante o foco.</li>
 <li><strong>Trello:</strong> só se você conectar. O app apenas lê os cartões atribuídos a você.</li>
 <li><strong>IA do próprio Android (Gemini Nano):</strong> roda no aparelho, mas usa o ML Kit, do Google, que pode enviar ao Google dados técnicos de desempenho e de uso. O texto das suas notas não faz parte desses dados.</li>
+<li><strong>Texto de imagens (celular):</strong> ao tocar em Extrair texto, a leitura acontece no aparelho, com o ML Kit, do Google, que pode enviar ao Google dados técnicos de desempenho e de uso. A imagem e o texto lido não fazem parte desses dados.</li>
 <li><strong>Aviso de versão nova:</strong> se estiver disponível nesta instalação, o app consulta qual é a versão mais recente. Nenhum dado seu vai no pedido.</li>
 </ul>
 <p>Como em qualquer acesso à internet, esses serviços recebem o endereço de rede do aparelho e seguem as próprias políticas de privacidade.</p>
+<h2>Modo família</h2>
+<p>Só existe se você criar uma família ou aceitar um convite.</p>
+<ul>
+<li><strong>O que a família vê:</strong> o nome que você escreveu, o humor que você marcar no dia e as notas, com as imagens, que estão na pasta Família. O histórico de humor, as outras notas, as tarefas e a agenda não vão.</li>
+<li><strong>Onde fica:</strong> no Firebase, do Google. Nome, humor, notas e imagens são cifrados no seu aparelho antes de sair, e a chave fica só com a família. O Google e o responsável pelo Incomoda não conseguem ler. Eles podem ver o endereço de rede, os horários, o tamanho do que foi guardado e um código sem nome para cada aparelho.</li>
+<li><strong>O convite:</strong> quem tem o link pode pedir para entrar, e quem criou a família decide se aceita. Mande só para a pessoa certa.</li>
+<li><strong>Para tirar:</strong> mova a nota para outra pasta ou saia da família em Configurações. O que era seu é apagado do servidor quando o aparelho se conecta. O que alguém já leu ou copiou continua com a pessoa.</li>
+</ul>
 <h2>Dados da sua conta do Google</h2>
 <p>Só existem se você conectar a conta, e servem apenas para o que você vê no app:</p>
 <ul>
@@ -59,10 +70,10 @@
 </ul>
 <p>O Incomoda não usa o serviço de Acessibilidade.</p>
 <h2>Proteção</h2>
-<p>Tarefas, notas, conversas e outros dados principais são cifrados no aparelho quando o sistema oferece um cofre de chaves. Se não oferecer, o app avisa. Notas em arquivos .txt no computador, anexos de notas não trancadas, backups exportados sem senha e arquivos de sincronização não são cifrados pelo app. O backup protegido por senha é cifrado e só abre com ela. Notas trancadas continuam cifradas em todos esses lugares.</p>
+<p>Tarefas, notas, conversas, humor e outros dados principais são cifrados no aparelho quando o sistema oferece um cofre de chaves. Se não oferecer, o app avisa. Notas em arquivos .txt no computador, anexos de notas não trancadas, backups exportados sem senha e arquivos de sincronização não são cifrados pelo app. O backup protegido por senha é cifrado e só abre com ela. Notas trancadas continuam cifradas em todos esses lugares.</p>
 <h2>Como apagar</h2>
 <ul>
-<li><strong>Em Configurações, "Resetar dados"</strong> apaga tarefas, listas, notas, pastas de notas, rotinas, lixeira, sessões de foco e conversas com o Incomoda. Com a sincronização ligada, isso pode chegar aos seus outros aparelhos.</li>
+<li><strong>Em Configurações, "Resetar dados"</strong> apaga tarefas, listas, notas, pastas de notas, rotinas, lixeira, sessões de foco, histórico de humor e conversas com o Incomoda. Com a sincronização ligada, isso pode chegar aos seus outros aparelhos.</li>
 <li><strong>Na lista de conversas</strong>, dá para apagar uma ou todas.</li>
 <li><strong>Desconectar um serviço</strong> apaga o acesso guardado neste aparelho. Para cancelar a permissão por completo, remova o Incomoda também na conta do serviço.</li>
 <li><strong>No Android, desinstalar</strong> apaga o que o app guarda no aparelho.</li>
@@ -70,7 +81,7 @@
 <li><strong>Cópias em serviços que você conectou</strong> precisam ser apagadas neles.</li>
 </ul>
 <h2>Seus direitos</h2>
-<p>Seus dados ficam com você: é possível ver, corrigir, exportar e apagar pelo próprio app. O responsável pelo Incomoda não recebe esses dados e não tem como acessá-los.</p>
+<p>Seus dados ficam com você: é possível ver, corrigir, exportar e apagar pelo próprio app. O responsável pelo Incomoda não tem como ler esses dados, nem os do modo família, que chegam cifrados.</p>
 <h2>Contato</h2>
 <p>O responsável pelo Incomoda é Lucas Santana. Dúvidas e pedidos sobre privacidade: <a href="mailto:lucas.santana.st@hotmail.com">lucas.santana.st@hotmail.com</a></p>
 </main>
